@@ -1,0 +1,24 @@
+Package: metabricSurvival
+Type: Package
+Title: Predict Breast Cancer Survival Using Random Forest
+Version: 0.1.0
+Authors@R: c(
+    person(
+      "Muxi", "Zhang",
+      email = "Muxi.Zhang23@student.xjtlu.edu.cn",
+      role = c("aut", "cre")
+    )
+  )
+Description: An R package developed for the BIO215 Capstone Project. The package 
+    encapsulates a pre-trained Random Forest model trained on the METABRIC 
+    breast cancer dataset and provides a simple function to predict patient 
+    survival status (Living or Deceased) from clinical and genomic features.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Imports:
+    caret,
+    randomForest
+RoxygenNote: 7.3.3
+
+  

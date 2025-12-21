@@ -9,11 +9,11 @@ Authors@R: c(
       role = c("aut", "cre")
     )
   )
-Description: An R package developed for the BIO215 Capstone Project. The package 
-    encapsulates a pre-trained Random Forest model trained on the METABRIC 
-    breast cancer dataset and provides a simple function to predict patient 
-    survival status (Living or Deceased) from clinical and genomic features.
-License: MIT
+Description: An R package developed as part of a university capstone project.
+The package encapsulates a pre-trained Random Forest model trained on the
+METABRIC breast cancer dataset and provides a simple function to predict
+patient survival status (Living or Deceased) from clinical and genomic features.
+License: MIT + file LICENSE
 Encoding: UTF-8
 LazyData: true
 Imports:
@@ -22,3 +22,4 @@ Imports:
 RoxygenNote: 7.3.3
 
   
+

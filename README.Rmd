@@ -18,3 +18,4 @@ library(metabricSurvival)
 # newdata should be a data.frame of patient features
 pred_class <- predict_survival(newdata, type = "class")
 pred_prob  <- predict_survival(newdata, type = "prob")
+
